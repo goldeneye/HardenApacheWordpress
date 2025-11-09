@@ -1,0 +1,110 @@
+Harden Apache WordPress
+Copyright 2025 Golden Eye (goldeneye)
+
+This project was developed and is maintained by Golden Eye.
+
+================================================================================
+
+ATTRIBUTION REQUIRED
+
+If you use, modify, or distribute this software or derivative works,
+you MUST preserve this NOTICE file and provide attribution to the
+original author as specified below.
+
+================================================================================
+
+ORIGINAL PROJECT INFORMATION
+
+Project Name:    Harden Apache WordPress
+Author:          Golden Eye
+GitHub:          https://github.com/goldeneye
+Project URL:     https://github.com/goldeneye/HardenApacheWordpress
+License:         Apache License 2.0
+
+================================================================================
+
+SUPPORT THE ORIGINAL AUTHOR
+
+This project took hundreds of hours to develop and test across 300+
+production sites. If you find this project useful, please consider
+supporting the original author:
+
+GitHub Sponsors: https://github.com/sponsors/goldeneye
+PayPal:          https://www.paypal.com/ncp/payment/YFWBHYVM9SZQJ
+
+Your support helps maintain this project and develop new features.
+
+================================================================================
+
+REQUIRED ATTRIBUTION
+
+When using this software or derivative works, you must:
+
+1. Preserve this NOTICE file in any distribution of the source code
+2. Include attribution to the original project in any documentation
+3. Maintain links to the original repository
+4. Credit "Golden Eye" as the original author
+
+Suggested attribution text:
+
+    "Based on Harden Apache WordPress by Golden Eye
+     https://github.com/goldeneye/HardenApacheWordpress"
+
+================================================================================
+
+MODIFICATIONS
+
+If you modify this software, you must:
+
+1. Clearly mark your modifications as such
+2. Maintain this NOTICE file with original attribution
+3. Add your own copyright notice for your modifications
+4. Comply with the Apache License 2.0 terms
+
+================================================================================
+
+COMMERCIAL USE
+
+This software may be used for commercial purposes under the terms of
+the Apache License 2.0. However, you must still:
+
+- Preserve this NOTICE file
+- Provide attribution to the original author
+- Maintain links to the original repository
+
+================================================================================
+
+SPONSORSHIP AND DONATIONS
+
+If you or your organization benefits from this project, please consider
+becoming a sponsor or making a donation. Your support ensures continued
+development and maintenance.
+
+Sponsorship options:
+- GitHub Sponsors: https://github.com/sponsors/goldeneye (recurring)
+- PayPal: https://www.paypal.com/ncp/payment/YFWBHYVM9SZQJ (one-time)
+
+================================================================================
+
+DISCLAIMER
+
+This software is provided "AS IS" without warranty of any kind.
+See the LICENSE file for full terms and conditions.
+
+================================================================================
+
+PRODUCTION TESTING
+
+This project has been production-tested across 300+ WordPress and Laravel
+sites since 2025. While extensively tested, you should always test in a
+staging environment before deploying to production.
+
+================================================================================
+
+For questions, issues, or contributions, please visit:
+https://github.com/goldeneye/HardenApacheWordpress
+
+Thank you for using Harden Apache WordPress!
+
+- Golden Eye
+  https://github.com/goldeneye

@@ -1,0 +1,12 @@
+# GitHub Sponsors configuration
+# This displays a "Sponsor" button on your repository
+
+# GitHub Sponsors username
+github: [goldeneye]
+
+# Ko-fi username (if you create one later, otherwise remove this line)
+# ko_fi: goldeneye
+
+# PayPal donation link
+custom:
+  - 'https://www.paypal.com/ncp/payment/YFWBHYVM9SZQJ'
